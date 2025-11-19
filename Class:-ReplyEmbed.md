@@ -1,4 +1,4 @@
-This class is responsible for replacing Discord.JS's EmbedBuilder with something compatibile with the Translations API. Backwards compatibile with EmbedBuilder.
+This class is responsible for replacing Discord.JS's EmbedBuilder with something compatibile with the [Translations API](https://github.com/eclairbakery/EclairBot/wiki/API:-Translations-API). Backwards compatibile with EmbedBuilder.
 
 ## Discord.JS dependencies
 * APIEmbed
@@ -10,7 +10,7 @@ This class is responsible for replacing Discord.JS's EmbedBuilder with something
 
 ## Internal dependencies
 * PredefinedColors, RarelyUsedColors from src/util/color.js
-* Translations API
+* [Translations API](https://github.com/eclairbakery/EclairBot/wiki/API:-Translations-API)
 
 ## Methods
 * setAuthor(author: EmbedAuthorOptions)
