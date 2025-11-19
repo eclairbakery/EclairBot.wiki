@@ -6,6 +6,6 @@ Translations API can customize all the texts made by the [ReplyEmbed](https://gi
 * ConfigTranslation = { input: string[] | string, output: string }
 
 ## API Functions
-* **internal** translateString(what: string)
-* **internal** translateObj<T extends TranslateableObject>(what: T): T
-* **alias: t** function translate(what: Translateable): Translateable
+* **(internal)** translateString(what: string)
+* **(internal)** translateObj<T extends TranslateableObject>(what: T): T
+* **(alias: t)** function translate(what: Translateable): Translateable
