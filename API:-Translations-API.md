@@ -9,4 +9,4 @@ Translations API can customize all the texts made by the [ReplyEmbed](https://gi
 * **(internal)** translateString(what: string)
 * **(internal)** translateObj<T extends TranslateableObject>(what: T): T
 * **(alias: t)** function translate(what: Translateable): Translateable
-* function translatePatternToRegex(input: string): RegExp
+* **(internal)** function translatePatternToRegex(input: string): RegExp
