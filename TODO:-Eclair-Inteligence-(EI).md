@@ -1,5 +1,8 @@
-To do:
+**Currently ToDo:**
 
 - fix EI's memory issues
-- ocr
 - image generation
+- fix system prompt
+
+## Done
+- OCR (image to text)
